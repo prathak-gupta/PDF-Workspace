@@ -1,0 +1,25 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pypdf
+python-multipart
+pikepdf
+Pillow
+python-docx
+pdf2docx
+tabula-py
+
+# Optional: For local Windows development only (not needed on Ubuntu)
+docx2pdf ; platform_system == "Windows"
+pandas
+openpyxl
+camelot-py
+pdfplumber
+reportlab
+PyMuPDF
+pytesseract
+cryptography
+
+# Test dependencies
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+httpx>=0.25.0

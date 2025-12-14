@@ -1,0 +1,109 @@
+# Root .gitignore for PDFEditorTest
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+build/
+# If using pnpm or yarn's PnP, ignore stores
+.pnp.*
+.pnpm-store/
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+node-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.local.env
+.env.*.local
+
+# Vercel / Netlify / Deploy platforms
+.vercel/
+.now/
+.netlify/
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+pip-wheel-metadata/
+.beewatch/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.venv/**
+backend/.venv/
+frontend/.venv/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+parts/
+.eggs/
+.installed.cfg
+
+# IDE & Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs, temp files
+*.log
+*.bak
+*.tmp
+*.swp
+
+# Certificates / secrets
+*.pem
+*.key
+*.crt
+credentials.json
+secrets.env
+
+# Database / local data
+*.sqlite3
+*.db
+
+# Docker
+docker-compose.override.yml
+.docker/
+
+# Misc
+coverage/
+coverage-report/
+report/
+```
