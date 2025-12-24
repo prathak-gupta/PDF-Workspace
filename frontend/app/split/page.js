@@ -104,7 +104,7 @@ export default function SplitPage() {
       formData.append('file', pdfFile)
       
       setProgress(20)
-      const response = await fetch('http://localhost:8000/get-pdf-pages', {
+      const response = await fetch('http://139.59.8.58/api/get-pdf-pages', {
         method: 'POST',
         body: formData
       })
@@ -185,7 +185,7 @@ export default function SplitPage() {
       }
 
       setProgress(30)
-      const res = await fetch('http://127.0.0.1:8000/split', {
+      const res = await fetch('http://139.59.8.58/api/split', {
         method: 'POST',
         body: formData,
       })

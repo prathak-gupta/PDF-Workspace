@@ -46,7 +46,7 @@ export default function CropPDFPage() {
       const formData = new FormData()
       formData.append('file', selectedFile)
       
-      const response = await fetch('http://localhost:8000/get-pdf-pages', {
+      const response = await fetch('http://139.59.8.58/api/get-pdf-pages', {
         method: 'POST',
         body: formData
       })
@@ -91,7 +91,7 @@ export default function CropPDFPage() {
       formData.append('bottom', cropValues.bottom)
       formData.append('pages', applyTo === 'all' ? 'all' : Array.from(selectedPages).join(','))
       
-      const response = await fetch('http://localhost:8000/crop-pdf', {
+      const response = await fetch('http://139.59.8.58/api/crop-pdf', {
         method: 'POST',
         body: formData
       })

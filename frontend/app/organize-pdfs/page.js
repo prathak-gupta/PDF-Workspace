@@ -98,7 +98,7 @@ export default function OrganizePDFsPage() {
       const formData = new FormData()
       files.forEach(file => formData.append('files', file))
       
-      const response = await fetch('http://localhost:8000/merge', {
+      const response = await fetch('http://139.59.8.58/api/merge', {
         method: 'POST',
         body: formData
       })

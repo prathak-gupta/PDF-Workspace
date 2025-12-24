@@ -55,7 +55,7 @@ export default function PdfToExcelPage() {
       setProgress(20)
       startProgressSimulation()
       const xhr = new XMLHttpRequest()
-      xhr.open('POST', 'http://127.0.0.1:8000/convert/pdf-to-excel', true)
+      xhr.open('POST', 'http://139.59.8.58/api/convert/pdf-to-excel', true)
       xhr.responseType = 'blob'
       xhr.timeout = 180000 // 3 minutes for larger PDFs
 
@@ -182,7 +182,7 @@ export default function PdfToExcelPage() {
     let mounted = true
     ;(async () => {
       try {
-        await fetch('http://127.0.0.1:8000/health')
+        await fetch('http://139.59.8.58/api/health')
         if (!mounted) return
       } catch (e) {
         if (!mounted) return

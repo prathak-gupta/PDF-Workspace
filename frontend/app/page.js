@@ -404,7 +404,7 @@ export function SplitTool() {
       fd.append('mode', mode)
       if (mode === 'every_n') fd.append('every_n', String(everyN))
       if (mode === 'ranges') fd.append('ranges', ranges)
-      const res = await fetch('http://127.0.0.1:8000/split/manifest', { method: 'POST', body: fd, signal: controller.signal })
+      const res = await fetch('http://139.59.8.58/api/split/manifest', { method: 'POST', body: fd, signal: controller.signal })
       if (!res.ok) {
         const txt = await res.text()
         setManifestError(txt || 'Failed to get manifest')
@@ -464,7 +464,7 @@ export function SplitTool() {
       if (mode === "ranges") formData.append("ranges", ranges)
 
       setProgress(30)
-      const res = await fetch("http://127.0.0.1:8000/split", {
+      const res = await fetch("http://139.59.8.58/api/split", {
         method: "POST",
         body: formData,
       })
@@ -615,7 +615,7 @@ export function SplitTool() {
                         if (mode === 'every_n') fd.append('every_n', String(everyN))
                         if (mode === 'ranges') fd.append('ranges', ranges)
                         fd.append('part_index', String(idx))
-                        const res = await fetch('http://127.0.0.1:8000/split/part', { method: 'POST', body: fd })
+                        const res = await fetch('http://139.59.8.58/api/split/part', { method: 'POST', body: fd })
                         if (res.ok) {
                           const blob = await res.blob()
                           const url = window.URL.createObjectURL(blob)
@@ -719,7 +719,7 @@ export function MergeTool() {
 
     try {
       setProgress(25)
-      const response = await fetch("http://127.0.0.1:8000/merge", {
+      const response = await fetch("http://139.59.8.58/api/merge", {
         method: "POST",
         body: formData,
       })

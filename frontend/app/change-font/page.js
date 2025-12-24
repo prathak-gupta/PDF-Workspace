@@ -128,7 +128,7 @@ export default function ChangeFontPage() {
         setProgress(0)
       }
       
-      xhr.open('POST', 'http://localhost:8000/change-font')
+      xhr.open('POST', 'http://139.59.8.58/api/change-font')
       xhr.responseType = 'arraybuffer'
       xhr.send(formData)
     } catch (err) {

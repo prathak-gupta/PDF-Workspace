@@ -39,7 +39,7 @@ export default function AddMarginPage() {
       const formData = new FormData()
       formData.append('file', selectedFile)
       
-      const response = await fetch('http://localhost:8000/get-pdf-pages', {
+      const response = await fetch('http://139.59.8.58/api/get-pdf-pages', {
         method: 'POST',
         body: formData
       })
@@ -83,7 +83,7 @@ export default function AddMarginPage() {
       formData.append('bottom', marginValues.bottom)
       formData.append('pages', applyTo === 'all' ? 'all' : Array.from(selectedPages).join(','))
       
-      const response = await fetch('http://localhost:8000/add-margin', {
+      const response = await fetch('http://139.59.8.58/api/add-margin', {
         method: 'POST',
         body: formData
       })

@@ -66,7 +66,7 @@ export default function ProtectPDFPage() {
       formData.append('file', file)
       formData.append('password', password)
       
-      const response = await fetch('http://localhost:8000/protect-pdf', {
+      const response = await fetch('http://139.59.8.58/api/protect-pdf', {
         method: 'POST',
         body: formData
       })

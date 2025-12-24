@@ -38,7 +38,7 @@ export default function PDFToImagesPage() {
       formData.append('image_format', imageFormat)
       formData.append('dpi', dpi)
       
-      const response = await fetch('http://localhost:8000/pdf-to-images', {
+      const response = await fetch('http://139.59.8.58/api/pdf-to-images', {
         method: 'POST',
         body: formData
       })

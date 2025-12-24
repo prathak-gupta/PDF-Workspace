@@ -49,7 +49,7 @@ export default function HTMLToPDFPage() {
       formData.append('page_size', pageSize)
       formData.append('orientation', orientation)
       
-      const response = await fetch('http://localhost:8000/html-to-pdf', {
+      const response = await fetch('http://139.59.8.58/api/html-to-pdf', {
         method: 'POST',
         body: formData
       })

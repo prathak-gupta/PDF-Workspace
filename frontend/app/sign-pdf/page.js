@@ -133,7 +133,7 @@ export default function SignPdf() {
     formData.append("file", file)
 
     try {
-      const res = await fetch("http://127.0.0.1:8000/get-pdf-pages", {
+      const res = await fetch("http://139.59.8.58/api/get-pdf-pages", {
         method: "POST",
         body: formData
       })
@@ -161,7 +161,7 @@ export default function SignPdf() {
     formData.append("dpi", "100")
 
     try {
-      const res = await fetch("http://127.0.0.1:8000/get-page-image", {
+      const res = await fetch("http://139.59.8.58/api/get-page-image", {
         method: "POST",
         body: formData
       })
@@ -407,7 +407,7 @@ export default function SignPdf() {
     formData.append("page", selectedPage.toString())
 
     try {
-      const res = await fetch("http://127.0.0.1:8000/sign-pdf-advanced", {
+      const res = await fetch("http://139.59.8.58/api/sign-pdf-advanced", {
         method: "POST",
         body: formData,
       })

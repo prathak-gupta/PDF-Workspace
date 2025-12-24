@@ -193,7 +193,7 @@ export default function EditPdf() {
     formData.append("file", file)
 
     try {
-      const res = await fetch("http://127.0.0.1:8000/get-pdf-pages", {
+      const res = await fetch("http://139.59.8.58/api/get-pdf-pages", {
         method: "POST",
         body: formData
       })
@@ -224,7 +224,7 @@ export default function EditPdf() {
     formData.append("dpi", "150")
 
     try {
-      const res = await fetch("http://127.0.0.1:8000/get-page-image", {
+      const res = await fetch("http://139.59.8.58/api/get-page-image", {
         method: "POST",
         body: formData
       })
@@ -446,7 +446,7 @@ export default function EditPdf() {
     formData.append("annotations", JSON.stringify(annotations))
 
     try {
-      const res = await fetch("http://127.0.0.1:8000/apply-annotations", {
+      const res = await fetch("http://139.59.8.58/api/apply-annotations", {
         method: "POST",
         body: formData
       })

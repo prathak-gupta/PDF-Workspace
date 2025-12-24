@@ -46,7 +46,7 @@ export default function WatermarkPage() {
       const formData = new FormData()
       formData.append('file', selectedFile)
       
-      const response = await fetch('http://localhost:8000/get-pdf-pages', {
+      const response = await fetch('http://139.59.8.58/api/get-pdf-pages', {
         method: 'POST',
         body: formData
       })
@@ -97,7 +97,7 @@ export default function WatermarkPage() {
       formData.append('pages', applyTo === 'all' ? 'all' : Array.from(selectedPages).join(','))
       formData.append('position', position)
       
-      const response = await fetch('http://localhost:8000/add-watermark', {
+      const response = await fetch('http://139.59.8.58/api/add-watermark', {
         method: 'POST',
         body: formData
       })

@@ -40,7 +40,7 @@ export default function PdfToWordPage() {
     setProgress(20)
     // Use XMLHttpRequest for accurate upload/download progress
     const xhr = new XMLHttpRequest()
-    xhr.open('POST', 'http://127.0.0.1:8000/convert/pdf', true)
+    xhr.open('POST', 'http://139.59.8.58/api/convert/pdf', true)
     xhr.responseType = 'blob'
     xhr.timeout = 120000
 
@@ -120,7 +120,7 @@ export default function PdfToWordPage() {
     }
   }
 
-  useEffect(() => { let mounted = true; (async () => { try { await fetch('http://127.0.0.1:8000/health') } catch (e) {} })(); return () => { mounted = false } }, [])
+  useEffect(() => { let mounted = true; (async () => { try { await fetch('http://139.59.8.58/api/health') } catch (e) {} })(); return () => { mounted = false } }, [])
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-orange-50 via-amber-50 to-yellow-100 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900 transition-all duration-500">

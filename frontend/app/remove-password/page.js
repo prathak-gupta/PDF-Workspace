@@ -44,7 +44,7 @@ export default function RemovePasswordPage() {
       formData.append('file', file)
       formData.append('password', password)
       
-      const response = await fetch('http://localhost:8000/remove-password', {
+      const response = await fetch('http://139.59.8.58/api/remove-password', {
         method: 'POST',
         body: formData
       })

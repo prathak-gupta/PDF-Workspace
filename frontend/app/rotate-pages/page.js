@@ -40,7 +40,7 @@ export default function RotatePagesPage() {
       const formData = new FormData()
       formData.append('file', selectedFile)
       
-      const response = await fetch('http://localhost:8000/get-pdf-pages', {
+      const response = await fetch('http://139.59.8.58/api/get-pdf-pages', {
         method: 'POST',
         body: formData
       })
@@ -107,7 +107,7 @@ export default function RotatePagesPage() {
       formData.append('file', file)
       formData.append('rotations', JSON.stringify(rotations))
       
-      const response = await fetch('http://localhost:8000/rotate-pages', {
+      const response = await fetch('http://139.59.8.58/api/rotate-pages', {
         method: 'POST',
         body: formData
       })

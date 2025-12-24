@@ -55,7 +55,7 @@ export default function ExcelToPdfPage() {
       setProgress(20)
       startProgressSimulation()
       const xhr = new XMLHttpRequest()
-      xhr.open('POST', 'http://127.0.0.1:8000/convert/excel', true)
+      xhr.open('POST', 'http://139.59.8.58/api/convert/excel', true)
       xhr.responseType = 'blob'
       xhr.timeout = 120000 // 2 minutes
 
@@ -156,7 +156,7 @@ export default function ExcelToPdfPage() {
     let mounted = true
     ;(async () => {
       try {
-        await fetch('http://127.0.0.1:8000/health')
+        await fetch('http://139.59.8.58/api/health')
         if (!mounted) return
       } catch (e) {
         if (!mounted) return

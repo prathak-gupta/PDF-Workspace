@@ -33,7 +33,7 @@ export default function PDFToHTMLPage() {
       const formData = new FormData()
       formData.append('file', file)
       
-      const response = await fetch('http://localhost:8000/pdf-to-html', {
+      const response = await fetch('http://139.59.8.58/api/pdf-to-html', {
         method: 'POST',
         body: formData
       })

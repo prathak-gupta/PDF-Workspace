@@ -103,7 +103,7 @@ export default function ImagesToPdf() {
         setProgress(0)
       }
       
-      xhr.open('POST', 'http://127.0.0.1:8000/images-to-pdf')
+      xhr.open('POST', 'http://139.59.8.58/api/images-to-pdf')
       xhr.responseType = 'arraybuffer'
       xhr.send(formData)
     } catch (err) {

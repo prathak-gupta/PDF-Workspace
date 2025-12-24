@@ -53,7 +53,7 @@ export default function AddPageNumbersPage() {
       formData.append('color', color)
       formData.append('format_template', formatTemplate)
       
-      const response = await fetch('http://localhost:8000/add-page-numbers', {
+      const response = await fetch('http://139.59.8.58/api/add-page-numbers', {
         method: 'POST',
         body: formData
       })

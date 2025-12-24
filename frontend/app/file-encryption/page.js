@@ -35,7 +35,7 @@ export default function FileEncryptionPage() {
 
   const generateKey = async () => {
     try {
-      const response = await fetch('http://localhost:8000/generate-encryption-key?length=24')
+      const response = await fetch('http://139.59.8.58/api/generate-encryption-key?length=24')
       if (response.ok) {
         const data = await response.json()
         setSuggestedKey(data.key)
@@ -74,7 +74,7 @@ export default function FileEncryptionPage() {
       formData.append('password', password)
       formData.append('algorithm', algorithm)
       
-      const response = await fetch('http://localhost:8000/encrypt-file', {
+      const response = await fetch('http://139.59.8.58/api/encrypt-file', {
         method: 'POST',
         body: formData
       })
@@ -117,7 +117,7 @@ export default function FileEncryptionPage() {
       formData.append('file', file)
       formData.append('password', password)
       
-      const response = await fetch('http://localhost:8000/decrypt-file', {
+      const response = await fetch('http://139.59.8.58/api/decrypt-file', {
         method: 'POST',
         body: formData
       })

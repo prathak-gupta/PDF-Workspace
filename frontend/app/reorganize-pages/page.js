@@ -37,7 +37,7 @@ export default function ReorganizePagesPage() {
       const formData = new FormData()
       formData.append('file', selectedFile)
       
-      const response = await fetch('http://localhost:8000/get-pdf-pages', {
+      const response = await fetch('http://139.59.8.58/api/get-pdf-pages', {
         method: 'POST',
         body: formData
       })
@@ -109,7 +109,7 @@ export default function ReorganizePagesPage() {
       formData.append('file', file)
       formData.append('page_order', pageOrder)
       
-      const response = await fetch('http://localhost:8000/reorganize-pages', {
+      const response = await fetch('http://139.59.8.58/api/reorganize-pages', {
         method: 'POST',
         body: formData
       })

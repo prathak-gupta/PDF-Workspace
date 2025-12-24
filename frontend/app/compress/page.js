@@ -94,7 +94,7 @@ export default function CompressPage() {
 
       let res
       try {
-        res = await fetch("http://127.0.0.1:8000/compress", { method: "POST", body: formData, signal: controller.signal })
+        res = await fetch("http://139.59.8.58/api/compress", { method: "POST", body: formData, signal: controller.signal })
       } catch (err) {
         if (progressInterval) clearInterval(progressInterval)
         setMessage(err.name === 'AbortError' ? 'Error: request timed out' : `Error: ${err.message}`)
@@ -180,7 +180,7 @@ export default function CompressPage() {
     let mounted = true
     ;(async () => {
       try {
-        await fetch('http://127.0.0.1:8000/health')
+        await fetch('http://139.59.8.58/api/health')
         if (!mounted) return
       } catch (e) {
         if (!mounted) return

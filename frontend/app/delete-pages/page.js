@@ -38,7 +38,7 @@ export default function DeletePagesPage() {
       const formData = new FormData()
       formData.append('file', selectedFile)
       
-      const response = await fetch('http://localhost:8000/get-pdf-pages', {
+      const response = await fetch('http://139.59.8.58/api/get-pdf-pages', {
         method: 'POST',
         body: formData
       })
@@ -96,7 +96,7 @@ export default function DeletePagesPage() {
       formData.append('file', file)
       formData.append('pages_to_delete', Array.from(selectedPages).join(','))
       
-      const response = await fetch('http://localhost:8000/delete-pages', {
+      const response = await fetch('http://139.59.8.58/api/delete-pages', {
         method: 'POST',
         body: formData
       })
